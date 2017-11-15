@@ -1,6 +1,4 @@
-# Welcome to the Network wiki!
-
-Network is going to be the private social network. Holy oxymorons, Batman!
+Network is the first private social network. Holy oxymorons, Batman!
 
 ## Goals
 
