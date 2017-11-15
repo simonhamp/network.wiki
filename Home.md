@@ -1,3 +1,5 @@
+##Welcome to the Network
+
 Network is the first private social network. Holy oxymorons, Batman!
 
 ## Goals
