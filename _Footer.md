@@ -1,0 +1,1 @@
+© 2017 Simon Hamp [simonhamp.me](http://simonhamp.me)
