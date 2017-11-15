@@ -1,5 +1,3 @@
-# Built on Laravel
-
 Network is built on top of Laravel. Laravel is a beautiful framework to work with. If you're familiar with Laravel, you'll no doubt find customising and extending Network super easy.
 
 ## Extendable by default
