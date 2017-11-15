@@ -3,7 +3,7 @@ Network is the first private social network. Holy oxymorons, Batman!
 ## Goals
 
 I believe a social network should:
-- Keep you connected with friends and make new ones
+- Keep you connected with friends and help you make genuine new ones
 - Keep your data absolutely private
 - Only share what you want to share with the *people* you want to share it with
 - Protect you against bullies, ne'er-do-wells, terrorists and the like
@@ -22,7 +22,7 @@ I believe a social network should not:
 - Expose you to fraud, stalking or other harmful things
 - Remember everything you do, every website you visit, every place you go, every video you watch, every song you listen to, every photo you take, every relationship, break-up, birth, death, marriage, divorce, regrettable ONS, drunk text or any other highly personal thing you wouldn't want anyone outside your circle of trust to know about
 
-So I'm building Network as a way
+So I'm building Network in the hopes that others who value these ideals give it a go and we can work on building **the most open, private, (complicated-adjective-ridden) social network on the planet**.
 
 ## Installation
 
