@@ -1,4 +1,4 @@
-##Welcome to the Network
+## Welcome to the Network
 
 Network is the first private social network. Holy oxymorons, Batman!
 
